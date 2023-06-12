@@ -33,8 +33,9 @@
 * Logged in restaurant owner can delete dishes for their restaurant (delete)
 
 # Bonus Feature List
+
 ## 6. AWS Implementation
   * When submitting a review, logged in users can upload images of their order.
 
-** 7. Search
+## 7. Search
   * Logged in users can search by restaurant names, cuisine, and dishes
