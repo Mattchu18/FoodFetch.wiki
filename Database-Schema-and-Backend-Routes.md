@@ -1,7 +1,7 @@
 # Database Schema and Backend Routes
 
 ## Database Schema
-<img width="1207" alt="Screenshot 2023-06-12 at 8 35 55 PM" src="https://github.com/Mattchu18/FoodFetch/assets/113220412/fc6f4509-3eb3-405e-bcf5-e01b699eb084">
+<img width="1206" alt="Screenshot 2023-06-12 at 9 21 06 PM" src="https://github.com/Mattchu18/FoodFetch/assets/113220412/4f74733a-c891-43a2-a4c7-6195bf82f84f">
 
 
 ## Backend Routes
