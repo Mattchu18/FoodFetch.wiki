@@ -38,9 +38,6 @@
 `GET /api/orders/:orderId`
   * Returns the information for one order
 
-`PUT /api/orders/:orderId`
-  * Edits the information for one order
-
 `POST /api/orders`
   * Creates a new order
 
