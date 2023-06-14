@@ -39,8 +39,55 @@
     * I can log out of my account and be redirected to a home page that tells me to enter my address to look for nearby restaurants.
       * So that I can easily log out to keep my information secure.
 
+# Reviews
 
-# Orders
+## Create a Review
+* As a logged in user, I want to create a review for a restaurant I ordered from.
+  * When I am on the "Orders" page:
+    * I can create a review for the restaurant I ordered from
+      * Post a review button will appear next to the order
+
+## Read a Review
+* As a logged in user, I want to be able to read my reviews.
+  * When I am on the "Order" page:
+    * I will be able to see my review I made on the specific order I made
+
+## Update a Review
+* As a logged in user, I want to be able to update my reviews.
+  * When I am on the "Order" page:
+    * I will be able to edit my review text and rating I made on a specific order
+
+## Delete a Review 
+* As a logged in user, I want to be able to delete my reviews.
+  * When I am on the "Order" page: 
+    * I will be able to delete my review and a modal will appear so I can confirm my delete or cancel 
+
+
+# Restaurants 
+
+## Create a Restaurant
+* As a logged in user, who is a restaurant owner, I want to be able to create a restaurant
+  * When I am on the "Home" page a "Manage Restaurants" button will appear:
+    * I can click "create restaurant" to be redirected to a Restaurant form
+      * I will be able to give my restaurant a name, address, phone number, cuisine type, opening and closing times.
+
+## Read a Restaurant
+* As a logged in user, who is a restaurant owner, I want to be able to view my restaurants
+  * When I am on the "Manage Restaurants" page:
+    * I can see all my restaurants I own
+
+## Update a Restaurant
+* As a logged in user, who is a restaurant owner, I want to be able to update my restaurants
+  * When I am on the "Manage Restaurants" page:
+    * I can click the "Edit" button to edit my name, phone_number, and hours of operation.
+
+## Delete a Restaurant
+* As a logged in user, who is a restaurant owner, I want to be able to update my restaurants
+  * When I am on the "Manage Restaurants" page:
+    * I can click the "delete" button to delete my restaurant
+
+
+# Orders (Future Feature)
 
 ## Create an Order
 * As a logged in user, I want to be able to create an order from a restaurant.
@@ -67,32 +114,6 @@
       * The order will be deleted when I click "Cancel order"
         * There may also be a fee to cancel my order after I placed it.
     * I cannot cancel an order that has been placed over 5 minutes ago.
-
-
-# Reviews
-
-## Create a Review
-* As a logged in user, I want to create a review for a restaurant I ordered from.
-  * When I am on the "Orders" page:
-    * I can create a review for the restaurant I ordered from
-      * Post a review button will appear next to the order
-
-## Read a Review
-* As a logged in user, I want to be able to read my reviews.
-  * When I am on the "Order" page:
-    * I will be able to see my review I made on the specific order I made
-
-## Update a Review
-* As a logged in user, I want to be able to update my reviews.
-  * When I am on the "Order" page:
-    * I will be able to edit my review text and rating I made on a specific order
-
-## Delete a Review 
-* As a logged in user, I want to be able to delete my reviews.
-  * When I am on the "Order" page: 
-    * I will be able to delete my review and a modal will appear so I can confirm my delete or cancel 
-
-
 
 
 
