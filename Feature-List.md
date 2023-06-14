@@ -6,11 +6,11 @@
 * Logged in users are directed to a page to look for restaurants in their area.
 * Logged out users are directed to a home page that has you enter your address to look for restaurants near you and Sign In/Sign Up to start ordering
 
-## 2. Orders
-* Logged in user can order from restaurants. (create)
-* Logged in user can view orders. (read)
-* Logged in user can edit orders. (update)
-* Logged in user can delete order. (delete)
+## 2. Restaurants
+* Logged in user can be a restaurant owner and create a restaurant (create)
+* Logged in user can view their restaurant details. (read)
+* Logged in user can edit their restaurant details. (update)
+* Logged in user can delete their restaurant. (delete)
 
 ## 3. Reviews 
 * Logged in user can review an order they made previously. (create)
@@ -20,11 +20,11 @@
 
 
 # Future Feature List
-## 4. Restaurants
-* Logged in user can be a restaurant owner and create a restaurant (create)
-* Logged in user can view their restaurant details. (read)
-* Logged in user can edit their restaurant details. (update)
-* Logged in user can delete their restaurant. (delete)
+## 4. Orders
+* Logged in user can order from restaurants. (create)
+* Logged in user can view orders. (read)
+* Logged in user can edit orders. (update)
+* Logged in user can delete order. (delete)
 
 ## 5. Dishes
 * Logged in restaurant owner can create dish items (create)
