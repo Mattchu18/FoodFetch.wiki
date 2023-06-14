@@ -29,7 +29,7 @@
   * Logs out a user
 
 ## Orders
-`GET /api/user/orders`
+`GET /api/orders/user`
   * Returns the information for all current user orders
 
 `GET /api/orders`
@@ -49,7 +49,7 @@
 
 
 ## Reviews
-`GET /api/user/reviews`
+`GET /api/reviews/user`
   * Returns the information for all current user reviews
 
 `GET /api/reviews`
@@ -72,7 +72,7 @@
 `GET /api/restaurants`
   * Returns the information for all restaurants
 
-`GET /api/user/restaurants`
+`GET /api/restaurants/user`
   * Returns the information for all current user restaurants
 
 `GET /api/restaurants/:restaurantId`
