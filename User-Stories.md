@@ -86,6 +86,30 @@
   * When I am on the "Manage Restaurants" page:
     * I can click the "delete" button to delete my restaurant
 
+# Dishes
+
+## Create a dish
+  * As a logged in user, who is a restaurant owner, I want to be able to create a dish for my restaurant
+    * When I am viewing my restaurant page:
+      * I will see a "Add entree" button:
+        * When pressed a modal will appear to add my dish name, description, price, and image.
+
+## Read dishes
+  * I will be able to visit my restaurant page and see my dishes that the restaurant owner added.
+
+## Update dish
+  * As a logged in user, who is a restaurant owner, I want to be able to update a dish for my restaurant
+    * When I am viewing my restaurant page:
+      * I will be able to click the dish's "details" button:
+        * When pressed a modal will appear that has an edit button -- when clicked a modal will appear to edit my dish's name, description, price, and image.
+
+## Delete dish
+  * As a logged in user, who is a restaurant owner, I want to be able to delete a dish for my restaurant
+    * When I am viewing my restaurant page:
+      * I will be able to click the dish's "details" button: 
+        * When pressed a modal will appear that has a delete button -- when clicked a modal will appear to confirm my dish's deletion.
+ 
+
 
 # Orders (Future Feature)
 
