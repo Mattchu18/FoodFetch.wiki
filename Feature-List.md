@@ -12,7 +12,16 @@
 * Logged in user can edit their restaurant details. (update)
 * Logged in user can delete their restaurant. (delete)
 
-## 3. Reviews 
+## 3. Dishes
+* Logged in restaurant owner can create dish items (create)
+* Logged in restaurant owner can view their dishes for their restaurant (read)
+* Logged in restaurant owner can edit their dishes for their restaurant (update)
+* Logged in restaurant owner can delete dishes for their restaurant (delete)
+
+## 4. AWS Implementation
+  * When creating or updating a restaurant/dish, logged in users can upload images using AWS.
+
+## 5. Reviews 
 * Logged in user can review an order they made previously. (create)
 * Logged in user can view all reviews they made. (read)
 * Logged in user can edit review they made. (update)
@@ -20,22 +29,13 @@
 
 
 # Future Feature List
-## 4. Orders
+## 6. Orders
 * Logged in user can order from restaurants. (create)
 * Logged in user can view orders. (read)
 * Logged in user can edit orders. (update)
 * Logged in user can delete order. (delete)
 
-## 5. Dishes
-* Logged in restaurant owner can create dish items (create)
-* Logged in restaurant owner can view their dishes for their restaurant (read)
-* Logged in restaurant owner can edit their dishes for their restaurant (update)
-* Logged in restaurant owner can delete dishes for their restaurant (delete)
-
 # Bonus Feature List
-
-## 6. AWS Implementation
-  * When submitting a review, logged in users can upload images of their order.
 
 ## 7. Search
   * Logged in users can search by restaurant names, cuisine, and dishes
