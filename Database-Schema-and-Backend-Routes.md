@@ -28,7 +28,7 @@
 `DELETE /api/auth/`
   * Logs out a user
 
-## Orders
+## Orders (coming soon)
 `GET /api/orders/user`
   * Returns the information for all current user orders
 
@@ -58,7 +58,7 @@
 `GET /api/reviews/:reviewId`
   * Returns the information for one review
 
-`POST /api/reviews`
+`POST /api/restaurants/:restaurantId/reviews`
   * Creates a new review
 
 `PUT /api/reviews/:reviewId`
@@ -101,11 +101,14 @@
 `POST /api/restaurants/:restaurantId/dishes`
   * Creates a new dish for a restaurant
 
+`PUT /api/restaurants/:restaurantId/dishes/:dishId`
+  * Edits a dish for a restaurant
+
 `DELETE /api/restaurants/:restaurantId/dishes/:dishesId`
   * Deletes a dish from a restaurant
 
 
-## OrderDishes
+## OrderDishes (coming soon)
 `GET /api/order_dishes/:orderId`
   * Returns the all the dishes information for the order
 
